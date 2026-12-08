@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="sudocommand"
+version="1.0.0"
+displayName="SudoCommand"
+description='''
+Adds /sudo for operators on NeoForge 1.21.1.
+'''
+
+[[dependencies.sudocommand]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="SERVER"
+
+[[dependencies.sudocommand]]
+    modId="minecraft"
+    type="required"
+    versionRange=""
+    ordering="NONE"
+    side="SERVER"
