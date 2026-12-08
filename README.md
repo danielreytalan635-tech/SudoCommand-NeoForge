@@ -1,5 +1,3 @@
-# SudoCommand-NeoForge
-A lightweight server-side NeoForge 1.21.1 mod that adds /sudo &lt;targets> &lt;message|/command> for operators, supporting selectors (@a, @p), mod commands, and safe permission checks.
 # SudoCommand (NeoForge 1.21.1)
 
 A lightweight, server-side utility mod for **Minecraft 1.21.1 (NeoForge)** that lets operators execute commands or send chat messages as other players.
